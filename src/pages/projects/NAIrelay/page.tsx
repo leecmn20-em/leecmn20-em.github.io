@@ -37,7 +37,7 @@ function RepositoryLink() {
       <p>
         다운로드:
         <a
-          href="https://github.com/leecmn20-Em/Public-Releases/releases/download/nairelay-2.1.3/NAIrelay-2.1.3.zip"
+          href="https://github.com/leecmn20-em/Public-Releases/releases/download/nairelay-2.1.3/NAIrelay-2.1.3.zip"
           rel="noopener noreferrer"
         >
           {" "}

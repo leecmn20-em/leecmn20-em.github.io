@@ -24,7 +24,7 @@ function RepositoryLink() {
   return (
     <div className={styles.projectLink}>
       <a
-        href="https://github.com/leecmn20-Em/Sikcook-code"
+        href="https://github.com/leecmn20-em/Sikcook-code"
         target="_blank"
         rel="noopener noreferrer"
       >

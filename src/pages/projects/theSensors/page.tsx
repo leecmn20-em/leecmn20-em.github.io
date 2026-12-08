@@ -37,7 +37,7 @@ function RepositoryLink() {
       <p>
         다운로드:
         <a
-          href="https://github.com/leecmn20-Em/Public-Releases/releases/download/theSensors-1.0.0/theSensors.apk"
+          href="https://github.com/leecmn20-em/Public-Releases/releases/download/theSensors-1.0.0/theSensors.apk"
           rel="noopener noreferrer"
         >
           {" "}

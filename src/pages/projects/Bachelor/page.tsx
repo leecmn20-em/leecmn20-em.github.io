@@ -34,7 +34,7 @@ function RepositoryLink() {
   return (
     <div className={styles.projectLink}>
       <a
-        href="https://github.com/leecmn20-Em/IMU-human-gait-classification"
+        href="https://github.com/leecmn20-em/IMU-human-gait-classification"
         target="_blank"
         rel="noopener noreferrer"
       >

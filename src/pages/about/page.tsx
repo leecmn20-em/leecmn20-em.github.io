@@ -39,11 +39,11 @@ function AboutPage() {
         <p>
           Github:{" "}
           <a
-            href="https://github.com/leecmn20-Em"
+            href="https://github.com/leecmn20-em"
             rel="noopener noreferrer"
             target="_blank"
           >
-            github.com/leecmn20-Em
+            github.com/leecmn20-em
           </a>
         </p>
         <p>Discord: @elemental_master</p>
