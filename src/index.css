@@ -1,26 +1,52 @@
-:root {
-  font-family: system-ui, sans-serif;
-  color: #222;
-  background: #fff;
+@layer theme, base, components, utilities;
+@import "./styles/palette.css" layer(theme);
+@import "./styles/typography.css" layer(theme);
+@import "./styles/spacing.css" layer(theme);
 
-  --topbar-bg: #f8fafc;
-  --sidebar-bg: #f1f3f5;
-  --content-bg: #ffffff;
-  --divider-color: #d7dce2;
-}
+@layer base {
+  :root {
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background: var(--color-background);
+    line-height: var(--text-body-line-height);
+  }
 
-* {
-  box-sizing: border-box;
-}
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
 
-body {
-  margin: 0;
-}
+  body {
+    margin: 0;
+  }
 
-main {
-  max-width: 960px;
-  margin: 0 auto;
-  padding: 48px 24px;
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+
+  img,
+  video {
+    max-width: 100%;
+  }
+
+  a {
+    color: var(--color-link);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  .site-content > * {
+    max-width: 960px;
+    margin-inline: auto;
+    padding: var(--spacing-page-block) var(--spacing-page-inline);
+  }
 }
 
 .site-layout {
@@ -40,14 +66,12 @@ main {
   grid-area: topbar;
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 0 24px;
+  gap: calc(var(--spacing-default) * 0.75);
+  padding: 0 var(--spacing-page-inline);
 
   position: sticky;
   top: 0;
   z-index: 20;
-
-  background-color: var(--topbar-bg);
 }
 
 .topbar-ICON {
@@ -70,22 +94,17 @@ main {
   height: 44px;
   padding: 0;
 
-  color: #222;
-  font-size: 1.25rem;
+  color: var(--color-text);
+  font-size: var(--text-xl);
   background: transparent;
-  border: 1px solid var(--divider-color);
+  border: 1px solid var(--color-border);
   border-radius: 6px;
   cursor: pointer;
 }
 
-.menu-button:focus-visible {
-  outline: 2px solid #2563eb;
-  outline-offset: 2px;
-}
-
 .sidebar {
   grid-area: sidebar;
-  padding: 24px 16px;
+  padding: var(--spacing-wide) var(--spacing-content-padding);
 
   position: sticky;
   top: var(--topbar-height);
@@ -94,8 +113,7 @@ main {
   overflow-y: auto;
   z-index: 10;
 
-  background-color: var(--sidebar-bg);
-  border-right: 1px solid var(--divider-color);
+  border-right: 1px solid var(--color-border);
 
   scrollbar-width: none;
   -ms-overflow-style: none;
@@ -107,7 +125,7 @@ main {
 .sidebar-list {
   display: grid;
   grid-auto-rows: minmax(44px, auto);
-  gap: 4px;
+  gap: calc(var(--spacing-default) * 0.25);
 
   margin: 0;
   padding: 0;
@@ -119,34 +137,28 @@ main {
   align-items: center;
   width: 100%;
   min-width: 0;
-  padding: 8px 12px;
+  padding: var(--spacing-control-block) var(--spacing-control-inline);
 
-  color: #222;
+  color: var(--color-action-soft-text);
   text-decoration: none;
   border-radius: 6px;
-  background-color: #e3ebe6;
+  background-color: var(--color-action-soft);
 }
 
 .sidebar-link:hover {
-  background-color: #e2e6ea;
+  background-color: var(--color-action-soft-hover);
 }
 
 .sidebar-link:focus-visible {
-  outline: 2px solid #2563eb;
   outline-offset: -2px;
 }
 
 .site-content {
   grid-area: content;
   min-width: 0;
-  background-color: var(--content-bg);
 }
 
 @media (max-width: 768px) {
-  main {
-    padding: 32px 16px;
-  }
-
   .site-layout {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
@@ -155,7 +167,6 @@ main {
   }
 
   .topbar {
-    padding-inline: 16px;
     z-index: 40;
   }
 
@@ -180,7 +191,7 @@ main {
       visibility 180ms ease;
 
     z-index: 30;
-    box-shadow: 8px 0 24px rgb(0 0 0 / 15%);
+    box-shadow: 8px 0 24px var(--color-shadow-strong);
   }
 
   .sidebar[data-open="true"] {
@@ -196,7 +207,7 @@ main {
 
     visibility: hidden;
     opacity: 0;
-    background: rgb(0 0 0 / 35%);
+    background: var(--color-overlay);
     border: 0;
     pointer-events: none;
     transition:
@@ -234,6 +245,6 @@ main {
 }
 
 .returnback a {
-  color: grey;
+  color: var(--color-neutral-800);
   text-decoration: none;
 }

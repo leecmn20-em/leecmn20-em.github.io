@@ -1,7 +1,7 @@
 import styles from "@projects/projectDetail.module.css";
 import MarkdownRenderer from "@/components/markdown/MarkdownRenderer";
 import description from "./description.md?raw";
-import ReturnBack from "@/components/ReturnBack";
+import { ReturnBack } from "@ui";
 
 function Title() {
   return (
@@ -37,7 +37,7 @@ function RepositoryLink() {
       <p>
         다운로드:
         <a
-          href="https://github.com/leecmn20-Em/Public-Releases/releases/download/theSensors-1.0.0/theSensors.apk"
+          href="https://github.com/leecmn20-em/Public-Releases/releases/download/theSensors-1.0.0/theSensors.apk"
           rel="noopener noreferrer"
         >
           {" "}

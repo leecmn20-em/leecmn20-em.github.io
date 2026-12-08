@@ -1,17 +1,27 @@
-:where(.markdown) code {
-  padding: 0.15em 0.4em;
-  margin-inline: 0.08em;
+@layer base {
+  :where(.markdown) > :first-child {
+    margin-block-start: 0;
+  }
 
-  background-color: lightgrey;
-  color: black;
+  :where(.markdown) > :last-child {
+    margin-block-end: 0;
+  }
 
-  border: 1px solid black;
-  border-radius: 0.35rem;
+  :where(.markdown) code {
+    padding: 0.15em 0.4em;
+    margin-inline: 0.08em;
 
-  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
-  font-size: 0.875em;
-  line-height: 1.4;
+    background-color: var(--color-surface-inset);
+    color: var(--color-text-strong);
 
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
+    border: 1px solid var(--color-border-strong);
+    border-radius: 0.35rem;
+
+    font-family: var(--font-code);
+    font-size: 0.875em;
+    line-height: 1.4;
+
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
 }

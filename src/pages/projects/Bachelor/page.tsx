@@ -1,7 +1,7 @@
 import styles from "@projects/projectDetail.module.css";
 import MarkdownRenderer from "@/components/markdown/MarkdownRenderer";
 import description from "./description.md?raw";
-import ReturnBack from "@/components/ReturnBack";
+import { ReturnBack } from "@ui";
 
 function Title() {
   return (
@@ -34,7 +34,7 @@ function RepositoryLink() {
   return (
     <div className={styles.projectLink}>
       <a
-        href="https://github.com/leecmn20-Em/IMU-human-gait-classification"
+        href="https://github.com/leecmn20-em/IMU-human-gait-classification"
         target="_blank"
         rel="noopener noreferrer"
       >

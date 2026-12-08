@@ -1,18 +1,18 @@
 .project {
-  padding: 1rem;
-  margin-bottom: 1rem;
+  padding: var(--spacing-content-padding);
+  margin-bottom: var(--spacing-default);
 }
 
 .projectGrid {
   display: grid;
   grid-template-columns: minmax(0, 700px);
   justify-content: center;
-  gap: 26px;
+  gap: var(--spacing-section);
 }
 
 .projectCard {
-  border: 1px solid #ccc;
-  padding: 1rem;
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-content-padding);
   border-radius: 8px;
   transition: box-shadow 0.3s ease;
 }
@@ -27,7 +27,7 @@
 }
 
 .projectCard a:hover {
-  border-color: purple;
+  border-color: var(--color-purple-500);
 }
 
 .projectCard img {
@@ -44,15 +44,15 @@
   display: grid;
   place-items: center;
   min-height: 180px;
-  padding: 1.5rem;
+  padding: var(--spacing-wide);
   border-radius: 8px;
-  background-color: #f1f3f5;
-  color: #334155;
-  font-size: 1.25rem;
-  font-weight: 600;
+  background-color: var(--color-surface-muted);
+  color: var(--color-text-secondary);
+  font-size: var(--text-xl);
+  font-weight: var(--text-emphasis-weight);
   text-align: center;
 }
 
 .projectCard:hover {
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 8px var(--color-shadow-soft);
 }
